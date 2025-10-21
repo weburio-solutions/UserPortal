@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Portal</title>
+  <link rel="stylesheet" href="css/user.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>User Portal</h1>
+
+    <div id="auth-section">
+      <div id="login-box">
+        <h2>Login</h2>
+        <input id="login-email" type="email" placeholder="Email" />
+        <input id="login-pass" type="password" placeholder="Password" />
+        <button id="btn-login">Login</button>
+        <p>Don't have an account? <a href="#" id="show-register">Register</a></p>
+      </div>
+
+      <div id="register-box" style="display:none;">
+        <h2>Register</h2>
+        <input id="reg-name" type="text" placeholder="Full Name" />
+        <input id="reg-email" type="email" placeholder="Email" />
+        <input id="reg-pass" type="password" placeholder="Password" />
+        <button id="btn-register">Register</button>
+        <p>Already have an account? <a href="#" id="show-login">Login</a></p>
+      </div>
+    </div>
+
+    <div id="profile-section" style="display:none;">
+      <h2>Welcome, <span id="user-name"></span></h2>
+      <p>Email: <span id="user-email"></span></p>
+      <button id="btn-logout">Logout</button>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
